@@ -1,6 +1,5 @@
 import type { CSSProperties } from "react";
 import {
-  FaGithub,
   FaLinkedin,
   FaMedium,
   FaShieldAlt,
@@ -114,15 +113,6 @@ function Portfolio() {
             </Button>
             <Button variant="secondary" size="lg" href="#contact">
               Get in Touch
-            </Button>
-            <Button
-              variant="secondary"
-              size="lg"
-              href="#"
-              icon={<FaGithub size={18} />}
-              aria-label="GitHub (add profile URL)"
-            >
-              GitHub
             </Button>
           </div>
         </div>
@@ -785,15 +775,6 @@ function Portfolio() {
               icon={<FaMedium size={16} />}
             >
               Medium
-            </Button>
-            <Button
-              variant="secondary"
-              size="md"
-              href="#"
-              icon={<FaGithub size={16} />}
-              aria-label="GitHub (add profile URL)"
-            >
-              GitHub
             </Button>
           </div>
         </div>
