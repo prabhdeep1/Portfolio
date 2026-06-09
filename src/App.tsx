@@ -525,6 +525,108 @@ function Portfolio() {
         </div>
       </section>
 
+      <section id="academic-projects" className="section">
+        <div className="container fade-up">
+          <Typography variant="label" color="var(--accent-base)">
+            ACADEMIC PROJECTS &amp; CERTIFICATIONS
+          </Typography>
+          <Typography variant="h3" style={{ marginTop: spacingRem.xs, marginBottom: spacingRem.md }}>
+            Applied security training
+          </Typography>
+          <Typography variant="body" color="var(--dominant-text-muted)" style={{ marginBottom: spacingRem.lg }}>
+            Hands-on investigations, cloud security assessments, and vendor certifications across Zero Trust and
+            identity platforms.
+          </Typography>
+
+          <Typography variant="h4" style={{ marginBottom: spacingRem.sm }}>
+            Academic Projects
+          </Typography>
+          <div className="grid-3" style={{ marginBottom: spacingRem.lg }}>
+            <Card transparent>
+              <Typography variant="h4" style={{ marginBottom: spacingRem.xs }}>
+                York University - Cyber Security Operations
+              </Typography>
+              <Typography variant="mono" color="var(--dominant-text-muted)" style={{ marginBottom: spacingRem.xs }}>
+                DFIR · ATT&amp;CK · Incident Analysis
+              </Typography>
+              <ul
+                style={{
+                  margin: `${spacingRem.xs} 0 0`,
+                  paddingLeft: "1.1rem",
+                  color: "var(--dominant-text-muted)",
+                  fontSize: fontSizeRem.xs,
+                  lineHeight: 1.5,
+                }}
+              >
+                <li>Conducted disk and network forensic investigations on compromised systems.</li>
+                <li>Mapped adversary TTPs to MITRE ATT&amp;CK and produced executive/technical reports.</li>
+              </ul>
+            </Card>
+            <Card transparent>
+              <Typography variant="h4" style={{ marginBottom: spacingRem.xs }}>
+                George Brown Polytechnic - Cloud Computing Technologies
+              </Typography>
+              <Typography variant="mono" color="var(--dominant-text-muted)" style={{ marginBottom: spacingRem.xs }}>
+                Azure IAM · Cloud Monitoring · NIST CSF
+              </Typography>
+              <ul
+                style={{
+                  margin: `${spacingRem.xs} 0 0`,
+                  paddingLeft: "1.1rem",
+                  color: "var(--dominant-text-muted)",
+                  fontSize: fontSizeRem.xs,
+                  lineHeight: 1.5,
+                }}
+              >
+                <li>Implemented Azure IAM controls including RBAC, MFA, and Conditional Access.</li>
+                <li>Assessed IAM, storage, network security, and logging against NIST CSF controls.</li>
+              </ul>
+            </Card>
+          </div>
+
+          <Typography variant="h4" style={{ marginBottom: spacingRem.sm }}>
+            Certifications
+          </Typography>
+          <div className="grid-3">
+            <Card transparent>
+              <Typography variant="h4" style={{ marginBottom: spacingRem.xs }}>
+                CompTIA
+              </Typography>
+              <div style={pillRowStyle}>
+                <span className="tech-pill">CompTIA Security+</span>
+              </div>
+            </Card>
+            <Card transparent>
+              <Typography variant="h4" style={{ marginBottom: spacingRem.xs }}>
+                Netskope
+              </Typography>
+              <div style={pillRowStyle}>
+                <span className="tech-pill">Cloud Security Integrator (NSK 200)</span>
+                <span className="tech-pill">Cloud Security Architect (NSK 300)</span>
+              </div>
+            </Card>
+            <Card transparent>
+              <Typography variant="h4" style={{ marginBottom: spacingRem.xs }}>
+                Zscaler
+              </Typography>
+              <div style={pillRowStyle}>
+                <span className="tech-pill">ZIA Certified Administrator</span>
+                <span className="tech-pill">ZPA Certified Administrator</span>
+              </div>
+            </Card>
+            <Card transparent>
+              <Typography variant="h4" style={{ marginBottom: spacingRem.xs }}>
+                Okta
+              </Typography>
+              <div style={pillRowStyle}>
+                <span className="tech-pill">Workforce Identity Cloud (WIC) - 200</span>
+                <span className="tech-pill">Workforce Identity Cloud (WIC) - 300</span>
+              </div>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       <section id="toolkit" className="section">
         <div className="container fade-up">
           <Typography variant="label" color="var(--accent-base)">
