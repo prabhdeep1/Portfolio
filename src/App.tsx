@@ -11,6 +11,8 @@ import {
   FaHeadset,
   FaChevronRight,
   FaMicrosoft,
+  FaEnvelope,
+  FaPhone,
 } from "react-icons/fa";
 import { SiGooglecloud } from "react-icons/si";
 import { ThemeProvider } from "./components/ThemeProvider";
@@ -748,6 +750,24 @@ function Portfolio() {
           <Typography variant="body" color="var(--dominant-text-muted)" style={{ marginBottom: spacingRem.md, maxWidth: "42ch" }}>
             Open to cloud security, SASE/DLP, and Zero Trust engagements. Reach out on LinkedIn or Medium.
           </Typography>
+          <div style={{ marginBottom: spacingRem.md }}>
+            <Typography variant="body" style={{ fontWeight: 600, marginBottom: spacingRem.xs }}>
+              Prabhdeep Singh Taneja
+            </Typography>
+            <div style={{ display: "flex", gap: spacingRem.xs, flexWrap: "wrap" }}>
+              <Button
+                variant="secondary"
+                size="md"
+                href="mailto:prabhdeepsingh.infosec@gmail.com"
+                icon={<FaEnvelope size={16} />}
+              >
+                prabhdeepsingh.infosec@gmail.com
+              </Button>
+              <Button variant="secondary" size="md" href="tel:+19058726708" icon={<FaPhone size={16} />}>
+                +1 905 872 6708
+              </Button>
+            </div>
+          </div>
           <div
             style={{
               display: "flex",
